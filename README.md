@@ -55,3 +55,7 @@ Data Analyst | SQL | Python | Excel | Power BI | Tableau
 GitHub: https://github.com/1zishan
 
 Tableau Public Dashboard: https://public.tableau.com/views/HealthcareAnalyticsDashboard_17988023069470/HealthCareAnalyticsDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+## Dashboard Preview
+
+![Healthcare Analytics Dashboard](Screenshot%202027-01-01%20173644.png)
